@@ -2,8 +2,6 @@
 ### Figma design:
 https://www.figma.com/site/HSHBPqSJb6WnTSwq6bOxYP/Craigslist-Redesign?node-id=0-1&t=knJGg9YLnmA8dvVX-1
 
-This week I started learning the basics of HTML and CSS. It was my first time working with these two languages. At first, HTML felt pretty straightforward: you structure content by placing it between elements. CSS, on the other hand, gave me more control over the website’s appearance but also raised a lot of questions about positioning, spacing, and alignment, which was sometimes frustrating. Overall, though, the syntax of both felt easy to pick up.
-
 ### Learning resources: 
 https://livesession.io/blog/7-psychological-principles-for-better-ux/ 
 
