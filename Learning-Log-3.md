@@ -6,6 +6,8 @@ CSS：[style.css](https://github.com/user-attachments/files/22548186/style.css)
 
 pictures included in the website: https://drive.google.com/drive/folders/1JQZc6wl0SfzeNjzSK1-1P8TrsLpQ-MVb?usp=sharing
 
+(folder also available in main)
+
 ### Original Figma design:
 https://www.figma.com/site/HSHBPqSJb6WnTSwq6bOxYP/Craigslist-Redesign?node-id=0-1&t=knJGg9YLnmA8dvVX-1
 
