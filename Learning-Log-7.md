@@ -1,5 +1,5 @@
 # Learning Log 7: 
-[Homework](https://github.com/TianaiBi/Front-End-Web/tree/2d41292447905a275b49d220a0bf84012dc3e1f5/The%20Javascript%20Way%20Exercises/chapter9.js)
+[Homework](https://github.com/TianaiBi/Front-End-Web/tree/2d41292447905a275b49d220a0bf84012dc3e1f5/The%20Javascript%20Way%20Exercises/chapter9)
 
 ### Learning resources: 
 [The Javascript Way](https://github.com/thejsway/thejsway)
